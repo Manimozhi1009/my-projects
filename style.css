@@ -1,0 +1,206 @@
+/* Typography */
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+h1, h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Color Scheme */
+:root {
+  --primary-color: #2c3e50;   /* Deep navy */
+  --secondary-color: #e74c3c; /* Vibrant red */
+  --accent-color: #3498db;    /* Bright blue */
+  --background-color: #f4f4f4;
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+header, footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem;
+}
+
+/* Layout */
+header nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.project {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project:hover {
+  transform: scale(1.05);
+  border-color: var(--accent-color);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+button {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+}
+/* General Page Styles */
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #000000;
+}
+
+/* Links */
+a {
+    color: #0056b3;
+}
+
+a:hover,
+a:focus {
+    color: #003d80;
+    text-decoration: underline;
+}
+
+/* Form Elements */
+input,
+button,
+textarea {
+    font-size: 16px;
+    line-height: 1.5;
+}
+/* General Page Styles */
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #000000;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+/* Links */
+a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+a:hover,
+a:focus {
+    color: #003d80;
+    text-decoration: underline;
+}
+
+/* Form */
+input,
+button {
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    cursor: pointer;
+}
+a:focus,
+button:focus,
+input:focus {
+    outline: 3px solid #ff9900;
+    outline-offset: 2px;
+}
+
+/* Optional: Improve button appearance */
+button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background-color: #003d80;
+}
+/* Form labels */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Invalid input styling */
+input:invalid {
+    border: 2px solid #d00000;
+    background-color: #ffe6e6;
+}
+
+/* Error messages */
+.error-message {
+    color: #d00000;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Add icon before error messages */
+.error-message::before {
+    content: "⚠ ";
+    font-weight: bold;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Web Page</title>
+
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Our Community</h1>
+    <p>Our goal is to create an inclusive and welcoming environment for everyone.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <img src="community.jpg" alt="Community members participating in a local event">
+
+    <form>
+  <label for="name">Your Name</label>
+  <input 
+    type="text" 
+    id="name" 
+    name="name" 
+    placeholder="Your Name"
+    aria-describedby="name-error"
+    required
+  >
+  <p id="name-error" class="error-message">
+    Name is required.
+  </p>
+
+  <label for="email">Your Email</label>
+  <input 
+    type="email" 
+    id="email" 
+    name="email" 
+    placeholder="Your Email"
+    aria-describedby="email-error"
+    required
+  >
+  <p id="email-error" class="error-message">
+    Please enter a valid email address.
+  </p>
+
+  <button type="submit">Submit</button>
+</form>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2023 Community Web Page</p>
+  </footer>
+
+</body>
+</html>
